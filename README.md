@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>Download the latest version</b></a>
+  <a href="../../releases/latest"><b>Download the latest version</b></a> · <a href="mailto:bidock.app@gmail.com">Send feedback</a>
 </p>
 
 ## Contents
@@ -23,7 +23,7 @@
 - [Why the phone asks for each permission](#why-the-phone-asks-for-each-permission)
 - [Privacy](#privacy)
 - [Known limits](#known-limits)
-- [Questions, bugs and ideas](#questions-bugs-and-ideas)
+- [Feedback and contact](#feedback-and-contact)
 
 ## What it does
 
@@ -89,9 +89,14 @@ Everything stays between your phone and your Mac. There's no server, no account 
 - **Mac with Intel chips** isn't supported in this version.
 - **Not built yet:** the phone as a webcam.
 
-## Questions, bugs and ideas
+## Feedback and contact
 
-Open an [issue](../../issues): tell us your phone model, Android version, macOS version and what happened. Ideas and feature requests are very welcome. Please don't post screenshots that show your own notifications or personal details.
+We'd love to hear how BiDock works for you: what you like, what's missing and what goes wrong.
+
+- **Email:** [bidock.app@gmail.com](mailto:bidock.app@gmail.com), for feedback, questions, ideas, or anything else.
+- **GitHub:** open an [issue](../../issues) for a bug or an idea. Tell us your phone model, Android version, macOS version and what happened.
+
+Please don't send screenshots that show your own notifications or personal details.
 
 ---
 
