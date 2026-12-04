@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/screenshots/mac-home.png" width="860" alt="BiDock on the Mac: the connected phone, its status, quick actions, notifications, what's playing and a drop zone for files">
+</p>
+
+<p align="center">
   <a href="../../releases/latest"><b>Download the latest version</b></a> · <a href="mailto:bidock.app@gmail.com">Send feedback</a>
 </p>
 
@@ -34,6 +38,11 @@
 - **Media controls**: what's playing on the phone, with play, pause, skip and seek from the Mac.
 - **Find my phone**, and **Ring my Mac** from the phone.
 - **Several phones** on one Mac, over Wi-Fi or USB, even when the phone is the Wi-Fi hotspot.
+
+<p align="center">
+  <img src="docs/screenshots/mac-transfers.png" width="760" alt="Transfers on the Mac: overall progress, a paused copy, a copy to try again and finished copies"><br>
+  <i>Copies with progress, speed and time left</i>
+</p>
 
 ## Install on the Mac
 
