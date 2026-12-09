@@ -16,7 +16,7 @@
 
 ## Download
 
-Version 0.1.0, free. These links download the app files directly from this repository's [Releases](../../releases/latest) page.
+Version 0.1.0, free. All the files are also together in the [**download** folder](download/).
 
 | For | File | Size |
 |---|---|---|
