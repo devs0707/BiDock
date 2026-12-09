@@ -14,12 +14,25 @@
   <img src="docs/screenshots/mac-home.png" width="860" alt="BiDock on the Mac: the connected phone, its status, quick actions, notifications, what's playing and a drop zone for files">
 </p>
 
+## Download
+
+Version 0.1.0, free. These links download the app files directly from this repository's [Releases](../../releases/latest) page.
+
+| For | File | Size |
+|---|---|---|
+| **Mac** (Apple silicon, macOS 12+) | [⬇ BiDock-0.1.0-mac-arm64.dmg](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0-mac-arm64.dmg) | 116 MB |
+| **Mac** (same app, as a .zip) | [⬇ BiDock-0.1.0-mac-arm64.zip](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0-mac-arm64.zip) | 113 MB |
+| **Android phone** (Android 8+) | [⬇ BiDock-0.1.0.apk](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0.apk) | 2.4 MB |
+
+To check a download is genuine, compare its SHA-256 with [SHA256SUMS.txt](https://github.com/devs0707/BiDock/releases/download/v0.1.0/SHA256SUMS.txt) (on a Mac: `shasum -a 256 <file>`). Then follow the install steps below.
+
 <p align="center">
-  <a href="../../releases/latest"><b>Download the latest version</b></a> · <a href="mailto:bidock.app@gmail.com">Send feedback</a>
+  <a href="mailto:bidock.app@gmail.com">Send feedback</a>
 </p>
 
 ## Contents
 
+- [Download](#download)
 - [What it does](#what-it-does)
 - [Install on the Mac](#install-on-the-mac)
 - [Install on the phone](#install-on-the-phone)
@@ -48,7 +61,7 @@
 
 Needs a Mac with Apple silicon (M1 or later) and macOS 12 or later.
 
-1. Download **BiDock-0.1.0-mac-arm64.dmg** from [Releases](../../releases/latest), open it and drag **BiDock** into **Applications**.
+1. Download [**BiDock-0.1.0-mac-arm64.dmg**](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0-mac-arm64.dmg), open it and drag **BiDock** into **Applications**.
 2. Open BiDock. Because this free version isn't notarised by Apple yet, macOS stops it the first time:
    - **Right-click** (or Control-click) BiDock in Applications, choose **Open**, then **Open** again; or
    - open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to BiDock.
@@ -60,7 +73,7 @@ BiDock on the Mac doesn't ask for Bluetooth, camera or microphone access.
 
 Needs Android 8.0 or later.
 
-1. On the phone, download **BiDock-0.1.0.apk** from [Releases](../../releases/latest).
+1. On the phone, download [**BiDock-0.1.0.apk**](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0.apk).
 2. Open the file. If Android asks, allow your browser or Files app to **install unknown apps**.
 3. If **Play Protect** shows a warning, tap **More details → Install anyway**. BiDock isn't on Google Play yet. Leave Play Protect itself on.
 
