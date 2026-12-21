@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>Your Android phone, docked to your Mac.</b><br>
-  Notifications, clipboard, screen and files, directly over your Wi-Fi or a USB cable.<br>
+  Notifications, texts, calls, clipboard, screen and files, directly over your Wi-Fi or a USB cable.<br>
   No cloud, no account, encrypted end to end. Free.
 </p>
 
@@ -16,15 +16,15 @@
 
 ## Download
 
-Version 0.1.0, free. All the files are also together in the [**download** folder](download/).
+Version 0.1.1, free. New in 0.1.1: send big files (8 GB and more) from the phone to the Mac, and texts and calls on the Mac. All the files are also together in the [**download** folder](download/).
 
 | For | File | Size |
 |---|---|---|
-| **Mac** (Apple silicon, macOS 12+) | [⬇ BiDock-0.1.0-mac-arm64.dmg](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0-mac-arm64.dmg) | 116 MB |
-| **Mac** (same app, as a .zip) | [⬇ BiDock-0.1.0-mac-arm64.zip](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0-mac-arm64.zip) | 113 MB |
-| **Android phone** (Android 8+) | [⬇ BiDock-0.1.0.apk](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0.apk) | 2.4 MB |
+| **Mac** (Apple silicon, macOS 12+) | [⬇ BiDock-0.1.1-mac-arm64.dmg](https://github.com/devs0707/BiDock/releases/download/v0.1.1/BiDock-0.1.1-mac-arm64.dmg) | 116 MB |
+| **Mac** (same app, as a .zip) | [⬇ BiDock-0.1.1-mac-arm64.zip](https://github.com/devs0707/BiDock/releases/download/v0.1.1/BiDock-0.1.1-mac-arm64.zip) | 113 MB |
+| **Android phone** (Android 8+) | [⬇ BiDock-0.1.1.apk](https://github.com/devs0707/BiDock/releases/download/v0.1.1/BiDock-0.1.1.apk) | 2.4 MB |
 
-To check a download is genuine, compare its SHA-256 with [SHA256SUMS.txt](https://github.com/devs0707/BiDock/releases/download/v0.1.0/SHA256SUMS.txt) (on a Mac: `shasum -a 256 <file>`). Then follow the install steps below.
+To check a download is genuine, compare its SHA-256 with [SHA256SUMS.txt](https://github.com/devs0707/BiDock/releases/download/v0.1.1/SHA256SUMS.txt) (on a Mac: `shasum -a 256 <file>`). Then follow the install steps below.
 
 <p align="center">
   <a href="mailto:bidock.app@gmail.com">Send feedback</a>
@@ -45,7 +45,9 @@ To check a download is genuine, compare its SHA-256 with [SHA256SUMS.txt](https:
 ## What it does
 
 - **Notifications** from the phone on the Mac, with each app's own icon and name. Reply, act, dismiss, and mute noisy apps. One-time codes and bank messages show only the app's name in Mac banners; you read them in BiDock.
-- **Screen mirroring**: the phone's screen live on the Mac, with its sound.
+- **Texts**: read and answer conversations on the Mac, and start new ones.
+- **Calls**: see who's calling, answer, decline, end and dial from the Mac. You talk on the phone.
+- **Screen mirroring**: the phone's screen live on the Mac, with its sound. You can also tap, swipe, scroll and type on the phone from the Mac.
 - **Files and photos, both ways, any size**: drop files on the Mac window, or use "Send to Mac" in any app's share menu on the phone. Progress, speed and time left; pause, resume and cancel; an interrupted copy picks up where it stopped, and every file is checked when it arrives. Apps and scripts sent to the Mac wait for you to accept them.
 - **Clipboard, including pictures**, both ways.
 - **Media controls**: what's playing on the phone, with play, pause, skip and seek from the Mac.
@@ -61,7 +63,7 @@ To check a download is genuine, compare its SHA-256 with [SHA256SUMS.txt](https:
 
 Needs a Mac with Apple silicon (M1 or later) and macOS 12 or later.
 
-1. Download [**BiDock-0.1.0-mac-arm64.dmg**](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0-mac-arm64.dmg), open it and drag **BiDock** into **Applications**.
+1. Download [**BiDock-0.1.1-mac-arm64.dmg**](https://github.com/devs0707/BiDock/releases/download/v0.1.1/BiDock-0.1.1-mac-arm64.dmg), open it and drag **BiDock** into **Applications**.
 2. Open BiDock. Because this free version isn't notarised by Apple yet, macOS stops it the first time:
    - **Right-click** (or Control-click) BiDock in Applications, choose **Open**, then **Open** again; or
    - open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to BiDock.
@@ -73,9 +75,12 @@ BiDock on the Mac doesn't ask for Bluetooth, camera or microphone access.
 
 Needs Android 8.0 or later.
 
-1. On the phone, download [**BiDock-0.1.0.apk**](https://github.com/devs0707/BiDock/releases/download/v0.1.0/BiDock-0.1.0.apk).
+1. On the phone, download [**BiDock-0.1.1.apk**](https://github.com/devs0707/BiDock/releases/download/v0.1.1/BiDock-0.1.1.apk).
 2. Open the file. If Android asks, allow your browser or Files app to **install unknown apps**.
-3. If **Play Protect** shows a warning, tap **More details → Install anyway**. BiDock isn't on Google Play yet. Leave Play Protect itself on.
+3. If **Play Protect** shows a warning, tap **More details → Install anyway**. BiDock isn't on Google Play yet, and it asks for text and call permissions, which Android and Play Protect are careful about. Leave Play Protect itself on.
+4. On Android 13 or later, before turning on "Use this phone from the Mac", go to **Settings → Apps → BiDock → ⋮ → Allow restricted settings**.
+
+Already have BiDock 0.1.0? Install 0.1.1 over it. It updates in place and stays paired with your Mac.
 
 ## Pair the phone with the Mac
 
@@ -95,21 +100,25 @@ Every permission belongs to a feature, and you can say no to any of them; only t
 | Notification access | Showing phone notifications on the Mac |
 | Photos and videos | "Recent photos" on the Mac |
 | Camera | Scanning the pairing QR code, nothing else |
-| Microphone | The phone's sound on the Mac while mirroring the screen |
-
-BiDock doesn't ask for access to your texts, calls, contacts or call history.
+| Microphone | The phone's sound on the Mac while mirroring the screen (not calls) |
+| SMS (read, send, receive) | Reading and answering texts on the Mac |
+| Contacts | Showing names instead of numbers in texts and calls |
+| Phone and call log | Showing who is calling (Android gives the caller's number only with these) |
+| Answer and make calls | The Answer, Decline and Call buttons on the Mac |
+| Accessibility (optional) | Tapping, scrolling and typing on the phone from the Mac |
 
 ## Privacy
 
-Everything stays between your phone and your Mac. There's no server, no account and no analytics. Notifications, clipboard, screen and files travel only over your own network or USB cable, encrypted end to end, after you've checked the six-digit pairing code. Nothing is sent to us or to anyone else.
+Everything stays between your phone and your Mac. There's no server, no account and no analytics. Notifications, texts, clipboard, screen and files travel only over your own network or USB cable, encrypted end to end, after you've checked the six-digit pairing code. Nothing is sent to us or to anyone else.
 
 ## Known limits
 
 - **Not notarised / not on Google Play yet.** Expect the one-time macOS and Play Protect prompts described above.
 - **Screen sharing** asks for permission on the phone each time it starts, and apps that block screenshots (banking, protected video) show black.
 - **Clipboard on Android 10+:** Android doesn't let apps read the clipboard in the background, so copies on the phone sync while BiDock is open, or with the "Send clipboard" Quick Settings tile. Copies on the Mac always reach the phone.
+- **Call audio stays on the phone.** You can answer, decline, end and dial from the Mac, but you talk on the phone or its headset.
 - **Mac with Intel chips** isn't supported in this version.
-- **Not built yet:** the phone as a webcam.
+- **Not built yet:** pictures in texts (MMS), and the phone as a webcam.
 
 ## Feedback and contact
 
@@ -118,7 +127,7 @@ We'd love to hear how BiDock works for you: what you like, what's missing and wh
 - **Email:** [bidock.app@gmail.com](mailto:bidock.app@gmail.com), for feedback, questions, ideas, or anything else.
 - **GitHub:** open an [issue](../../issues) for a bug or an idea. Tell us your phone model, Android version, macOS version and what happened.
 
-Please don't send screenshots that show your own notifications or personal details.
+Please don't send screenshots that show your own messages, numbers, notifications or other personal details.
 
 ---
 
