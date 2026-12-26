@@ -19,6 +19,15 @@
 </p>
 
 <p align="center">
+  <a href="https://youtu.be/s4Mxh3eWJ9U"><img src="docs/bidock-demo.gif" width="360" alt="BiDock in 40 seconds: files from phone to Mac and back, phone photos, the phone's screen live, a shared clipboard and notifications on the Mac"></a><br>
+  <sub><a href="https://youtu.be/s4Mxh3eWJ9U">▶ Watch the full demo with sound on YouTube</a></sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/devs0707/BiDock/releases/latest"><b>⬇ Download free for Mac + Android</b></a>
+</p>
+
+<p align="center">
   <img src="docs/screenshots/mac-home.png" width="860" alt="BiDock on the Mac: the connected phone, its status, quick actions, notifications, what's playing and a drop zone for files">
 </p>
 
