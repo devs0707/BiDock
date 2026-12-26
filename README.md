@@ -11,6 +11,14 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/devs0707/BiDock/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/devs0707/BiDock?label=latest&color=0D7C72"></a>
+  <a href="https://github.com/devs0707/BiDock/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/devs0707/BiDock/total?color=0D7C72"></a>
+  <img alt="macOS 12+ on Apple silicon" src="https://img.shields.io/badge/Mac-macOS%2012%2B%20·%20Apple%20silicon-111">
+  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-3DDC84">
+  <a href="https://github.com/devs0707/BiDock/discussions"><img alt="Discussions" src="https://img.shields.io/github/discussions/devs0707/BiDock?color=555"></a>
+</p>
+
+<p align="center">
   <img src="docs/screenshots/mac-home.png" width="860" alt="BiDock on the Mac: the connected phone, its status, quick actions, notifications, what's playing and a drop zone for files">
 </p>
 
@@ -33,6 +41,7 @@ To check a download is genuine, compare its SHA-256 with [SHA256SUMS.txt](https:
 ## Contents
 
 - [Download](#download)
+- [Why BiDock](#why-bidock)
 - [What it does](#what-it-does)
 - [Install on the Mac](#install-on-the-mac)
 - [Install on the phone](#install-on-the-phone)
@@ -41,6 +50,13 @@ To check a download is genuine, compare its SHA-256 with [SHA256SUMS.txt](https:
 - [Privacy](#privacy)
 - [Known limits](#known-limits)
 - [Feedback and contact](#feedback-and-contact)
+
+## Why BiDock
+
+- **Made for Android + Mac.** Most phone-to-computer apps are built for Windows or iPhone. BiDock is built for people with an Android phone and a Mac.
+- **Nothing goes through the cloud.** The phone and the Mac talk directly over your Wi-Fi or a USB cable. There's no server, no account and no tracking.
+- **Big files just work.** Send files of 8 GB and more. If a copy is interrupted, it picks up where it stopped.
+- **Free.**
 
 ## What it does
 
@@ -125,7 +141,10 @@ Everything stays between your phone and your Mac. There's no server, no account 
 We'd love to hear how BiDock works for you: what you like, what's missing and what goes wrong.
 
 - **Email:** [bidock.app@gmail.com](mailto:bidock.app@gmail.com), for feedback, questions, ideas, or anything else.
+- **Questions and ideas:** ask in [Discussions](https://github.com/devs0707/BiDock/discussions).
 - **GitHub:** open an [issue](../../issues) for a bug or an idea. Tell us your phone model, Android version, macOS version and what happened.
+
+If BiDock is useful to you, a ⭐ on this page helps other people find it.
 
 Please don't send screenshots that show your own messages, numbers, notifications or other personal details.
 
